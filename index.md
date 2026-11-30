@@ -3,9 +3,10 @@ layout: mainpage
 markdown: kramdown
 ---
 
-### Save the Date: 19.09.2026
+### Präsentation zur Info-Veranstaltung
 
-[Unsere Info-Veranstaltung zur diesjährigen Lärmmessung in Griesheim und Goldstein](/termine#samstag-den-19092026-1400----informationsveranstaltung-zu-lärm--feinstaub--tempolimit-und-verkehrschaos)
+Bei unserer Info-Veranstaltung am 19.09.2026 haben wir die Ergebnisse der Bürger-Messungen vorgestellt.
+Die Ergebnisse finden sich zum Nachlesen in der Präsentation unter <https://www.esistzulaut.org/presentation.html>
 
 # Wir fordern: Keine Erweiterung der Autobahn A5!
 
