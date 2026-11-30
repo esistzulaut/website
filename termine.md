@@ -3,18 +3,6 @@ title: Termine der Bürgerinitiative ES IST ZU LAUT
 layout: default
 ---
 
-## Infokampagne zur Lärmmessung
-
-- ~~So, 14.6. ab 15:00 - 17:00, Neufeld, am Parkplatz (Wiese) (Griesheim-Nord)~~
-- ~~Mi, 17.6. Mi, ab 17:30, Lindenhag, Parkplatz Brombeerpfad (Griesheim Mitte)~~
-- ~~Sa, 20.6. ab 14:00 und~~
-- ~~So, 21.6. ab 13:00 Goldsteinpark (Fest zu 60 Jahren Vereinsring Goldstein), Zelt der Siedlergemeinschaft Goldstein~~
-- ~~Di, 23.6. ab 17:00 Uhr: Spaziergang und Infos ab Supermarkt REWE (Alte Falter-Straße) zur A5 (Griesheim-Süd)~~
-- ~~So., 17.07. 11-16 Uhr Siedlerfest der SGG, Heimathaus, Goldsteinstraße 300~~
-- ~~So., 26.07. 14-17 Uhr, Morgenzeile 1/Ecke Frankenfurt~~
-- Sa., 15.08. 10-14 Uhr, Boseweg 7
-- Sa., 29.08. 10-14 Uhr, Am Wiesenhof 9
-
 <!--
 {% include openstreetmap.html
     date='Donnerstag, den 28.04.' time='17:00'
@@ -24,11 +12,9 @@ layout: default
 -->
 
 {% include openstreetmap.html
-    date='Donnerstag, den 20.08.' time='19:00'
+    date='Donnerstag, 21. Januar 2027' time='19:00'
     title='Treffen der Bürgerinitiative "Es ist zu laut!"'
     description='Es ist das reguläre Treffen der Bürgerinitive zum Austausch von Informationen und zur weiteren Abstimmung von Aktionen.'
-
-    address='Restaurant Mainglück im Ruderclub Griesheim' geoURI='geo:50.090635,8.612273?z=16'
 %}
 
 <!--
@@ -45,19 +31,15 @@ layout: default
     Natürlich kann man auch weitere Orte hinzufügen, muss sich dann nur die geoURI von https://openstreetmap.org heraus suchen (rechts auf der Seite)
 -->
 
-{% include openstreetmap.html
-    date='Samstag, den 19.09.2026' time='14:00'
-    title='Informationsveranstaltung zu Lärm – Feinstaub – Tempolimit und Verkehrschaos'
-    description='Lockeres Ankommen ab 12:00. Ab 14 Uhr stellen wir die Ergebnisse unserer Lärmmessungen der letzten Monate vor. Anschließend gibt es Kaffee und selbstgemachte Kuchen / Muffins etc. Kuchen- und Geldspenden sind willkommen!'
-    address='Einbaumstraße' geoURI='geo:50.09083,8.61961?z=17'
-%}
+## 22. Mai 2027 Info-Veranstaltung zu Tempolimit und zur Europabrücke
 
-![Einbaumstraße](/assets/locations/Einbaumstraße-1.jpg){:class="left small"}
-![Einbaumstraße](/assets/locations/Einbaumstraße-2.jpg){:class="small"}
+1. die Forderung nach einem Tempolimit auf der innerstädtischen A5 (100km/h tags und 80 km/h nachts).
+Damit schließen wir an die fast schon zahllosen Lärmmessungen an, die viele Menschen in den letzten Monaten mit unserer Lärmmessungs-App gemacht haben.
+Das Ergebnis ganz grob: zum 28.11.2026 80230 (!) Messungen an 124 Standorten zeigen: Neufeld, Lindenhag, südliches Griesheim und Goldstein sind Lärmschwerpunkte mit durchschnittlich einer sehr häufigen und deutlichen Überschreitung der zulässigen Lärmobergrenze für bebaute Gebiete im Bereich von mehr als 75 db. Dagegen muss vorgegangen werden. Eine [Präsentation auf unserer Homepage](https://www.esistzulaut.org/presentation.html) zeigt, wie unsere Daten zustande kommen und was sie bedeuten. Sie basierte damals, im September 2026, auf einer noch viel geringeren Zahl von Messungen.
 
-Neu asphaltierte Fläche – beidseitig zu diesem Zeitpunkt noch nicht für den allgemeinen Straßenverkehr freigegeben.
-Durchfahrt aufgrund von aufgestellten Barrieren nicht möglich.
-Über die neu gepflasterten Gehwege für uns gut zugänglich.
+2. Wir wollen die Offenlegung aller Fakten und Pläne für den baulichen Zustand / die Sanierung  / den möglichen Abriss und Neubau der Europabrücke erreichen.
+
+Beide Fragen werden im Mittelpunkt einer öffentlichen Veranstaltung am Samstag, 22. Mai 2027 sein. Alle weiteren Infos dazu folgen später.
 
 <!--
 ## Nächste Brückentreffen
